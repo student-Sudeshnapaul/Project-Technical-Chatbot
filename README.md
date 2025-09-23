@@ -1,4 +1,5 @@
 🤖 Project Technical Chatbot
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTNyMTc1Njk2NWZtZHhnZDRrdzl0Znk1dnBkMXFiZXRwcWNqdnB2biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/S60CrN9iMxFlyp7uM8/giphy.gif" width="400">
 
 An AI-powered chatbot built with HTML, CSS, and JavaScript, leveraging the Google Gemini API for intelligent and interactive conversations.
 
